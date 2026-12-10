@@ -1,7 +1,7 @@
 8f0e2cd40e05189ec81232da84bd6e1a *COPYING
-0ec87e6c6eef81ff8803d17acb883dec *DESCRIPTION
+624034dbb1cb3450ce8eb6e808ff2fd9 *DESCRIPTION
 681dcf58b6e2cd67eef83da1bd479046 *NAMESPACE
-dc7adefefd5f6fdacdc46d766b64c11b *NEWS.md
+1fda75df5a0e0ca2540a65c376c93679 *NEWS.md
 aa90d596f2b9be553ef81dcf132d880e *R/Class-LAS.R
 f45fec2ce90492e16e62ec8d6a90ad7c *R/Class-LAScatalog.R
 4ddf965266bb90425cf3b8861da7c5c3 *R/Class-LAScluster.R
@@ -40,7 +40,7 @@ d8e1f717760e4dd697cca1568a355373 *R/doc-lidR.R
 3d9e73ba095412b823dc8462ca0ed6a1 *R/doc-parallelism.R
 408ff53ad48e1d10cf8c31e1fe02f13f *R/doc-spatialindex.R
 0f0d51e4e17edc8ab097db27ad4b4d7c *R/engine.R
-98afc40e5761f79f44cc4d84e2a16c47 *R/engine_apply.R
+36c059afed7d25dda045a4ce3a6643a7 *R/engine_apply.R
 5a0caea559257118da1caf63aef3aef4 *R/engine_chunks.R
 0312fbdc6d733f36466012a6291ef144 *R/engine_crop.R
 ac7f3d74a96a420ba096bd91f3622fec *R/engine_index.R
@@ -52,7 +52,7 @@ a218ed20881f2d2baf01788e093cf862 *R/filters.R
 11e679e4b7d3abd4caa26b7e32ad6969 *R/fit_shapes.R
 5ae214703bda2ffc5a961f107477550e *R/fullwaveform.R
 da53d4a9f398b984659dac0af80f8466 *R/generate_las.R
-27b1a5730d75836267e0e9f1bd2b0f0c *R/io_readLAS.R
+9299777716185cf0aca3672c4415f297 *R/io_readLAS.R
 e9955ddb62346d92cf441acb6681765c *R/io_readLAScatalog.R
 475bda7ae065a8c6f7292032f77990b0 *R/io_readXLAS.R
 66a6e5473312101e7f608f558d2ea7d6 *R/io_writeLAS.R
@@ -114,11 +114,11 @@ a2538658745351360514d3679abfcedd *R/utils_delaunay.R
 52e7c5ef5736c5ac8134d4552d21b422 *R/utils_misc.R
 b29f6b8aebf4e92c6a58f3f300ee5576 *R/utils_raster.R
 d6ee981a39118791a55e415f6d5af374 *R/utils_spatial_index.R
-71b347388bb00356ce75dad5bd726d93 *R/utils_threads.R
+075ab631a6c846cc09dd0012225d8d8d *R/utils_threads.R
 167e864e4432b424a294c56addca0e40 *R/voxelize_points.R
 5ff9c2b42f2b34bec923097f737a5f63 *R/zzz.R
-9c68699a687f14d8c44e75baef806f30 *README.md
-037a994ecd5d459fe869473f82af277d *build/vignette.rds
+f10215b2a715653096b219bdae6bdff4 *README.md
+8f0531c963257c242d2575d133252054 *build/vignette.rds
 c936975c4c006e03bef0394ed41d43ca *inst/CITATION
 e57b151916ab3d1e9f4f7c54d2b52a59 *inst/WORDLIST
 2616859640366eb88c1d0948dbae3c23 *inst/doc/lidR-LAS-class.R
@@ -126,7 +126,7 @@ a34eb47464351b41fcb2f4b08a044125 *inst/doc/lidR-LAS-class.Rmd
 9a7ee71360583268a0eea3a63372b4de *inst/doc/lidR-LAS-class.html
 3ae65d0296944c067e1a8a7da7cb31f7 *inst/doc/lidR-LAScatalog-class.R
 4218c4cba7264f5559ddec7ff8c4c3f6 *inst/doc/lidR-LAScatalog-class.Rmd
-e8fe60bcb3c8730d2a480b980efe3307 *inst/doc/lidR-LAScatalog-class.html
+410139585d2a36882ab121ee7c8c7f89 *inst/doc/lidR-LAScatalog-class.html
 6d77cdc0e31701330bdc0abd6c4d2cb4 *inst/doc/lidR-LAScatalog-engine.R
 c8fc772c153f4077ebe38e6764333c75 *inst/doc/lidR-LAScatalog-engine.Rmd
 4269dfe53fb07fbb60bcbd8b888100b0 *inst/doc/lidR-LAScatalog-engine.html
@@ -234,7 +234,7 @@ f2d00f1583923f7c11f0fa6dc19b2b11 *man/readLASheader.Rd
 e573cb3aecc76f11ad20fbb983e07f23 *man/sample_per_voxel.Rd
 88c3a994cd27637baef30965f579e532 *man/sample_random.Rd
 847d544307987f7fcd66014b167752c6 *man/segment.Rd
-c2d0d52a7a86291a1ca773a30c7080b8 *man/set_lidr_threads.Rd
+fd35facebe0802e71087bbf4dcad87f7 *man/set_lidr_threads.Rd
 aed293b7bed8edee81e37d1e6a026e28 *man/shape_detection.Rd
 a071d0ab410ece878521738305c66a76 *man/smooth_height.Rd
 c756a5efd5b374e666be0d9a8edb7afb *man/snag_wing2015.Rd
@@ -268,7 +268,7 @@ b56910af25fa29ea660994b9b6e5e8e8 *src/LAS.h
 aa18ad6c9c03c16b0c8fe03cd5bc1318 *src/UnitTests.cpp
 10d36e46dc13096a94824c56a6a3fd00 *src/altrep.cpp
 fd21f4d7c17fa1f0206b086dd54e1899 *src/concaveman/README-LICENSE
-4983de28e3558ccca26744ee9af7815a *src/concaveman/concaveman.h
+25c67ea6e38b3fe505952eb0aa63b7cc *src/concaveman/concaveman.h
 75646a98df284cae2cb555f8a2ecbb3e *src/concaveman/rtree.h
 f3dbea8c477f738bc594ba2eff25a91e *src/convaveman.cpp
 3de372e8570ba77eddb1cbb29794ca7c *src/hporro/LICENSE.md
@@ -292,8 +292,8 @@ cf09f8c7d8ab9e7b0fbe3ccd400b555c *src/spikefree/LICENSE.md
 81ca018edc32cf19c2019535b5424309 *src/spikefree/Spikefree.cpp
 b388efbd561a9ad069ea2323e0ab4351 *src/spikefree/Spikefree.h
 23dfdb8b83754c0b46818f547b8859af *tests/testthat.R
-483c1e41bd99dbac045ddec37e236032 *tests/testthat/Rplots.pdf
-e47c490b8950b606c8d58f7165885027 *tests/testthat/setup-testthat.R
+e20db5a484e7e676ce597aee32f3e805 *tests/testthat/Rplots.pdf
+3c3c54f1a579c3feb9fdef0b9189bba9 *tests/testthat/setup-testthat.R
 e6ec267f7ba48f7ffdc9c83b3c70e7b0 *tests/testthat/test-LAS.R
 d789357929904afd02ae3f0bce54569b *tests/testthat/test-LAScatalog.R
 40a7ec62d0c5b539408386347a608cf8 *tests/testthat/test-LASheader.R
@@ -310,7 +310,7 @@ a08d6ce8581792fef35008ee61b284e6 *tests/testthat/test-assertions.R
 12d8c538dd1e3622067bbb6ce947e0cf *tests/testthat/test-catalog_intersect.R
 b4579c2d89748f0f83e6485c43d31ab0 *tests/testthat/test-catalog_laxindex.R
 25ee40fd7d7ca785a56a215528143f8c *tests/testthat/test-catalog_retile.R
-91078f5a24b19a2844f1702221f9c5f7 *tests/testthat/test-classify_ground.R
+c3b4ecb57727a061381701abcb47e659 *tests/testthat/test-classify_ground.R
 a479955be2f0ce5b7f6f62697d7c1905 *tests/testthat/test-classify_noise.R
 eecc62af8135c8b39a34146b56fa3236 *tests/testthat/test-classify_poi.R
 c4b394466db361a25b95f7e1f4e5494b *tests/testthat/test-clip.R
